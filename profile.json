@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "title": "Gangatharan R — Backend Engineer | Java | Spring Boot",
+    "description": "Portfolio of Gangatharan R, Backend Engineer with 3 years of experience in Java, Spring Boot, REST APIs, and production support, with active work in Generative AI and Agentic AI.",
+    "availabilityBadge": "Open to Backend & Java Roles",
+    "copyrightYear": "2026"
+  },
+  "candidate": {
+    "initials": "GR",
+    "name": "Gangatharan R",
+    "photoSrc": "/images/profile.jpg",
+    "photoAlt": "Portrait of Gangatharan R",
+    "headline": "Backend Engineer | Java | Spring Boot",
+    "headlineParts": [
+      "Software Engineer",
+      "Java & Spring Boot",
+      "Generative AI"
+    ],
+    "location": "Bangalore, Karnataka",
+    "valueStatement": "3 years building enterprise Java backends — now applying Generative AI and Agentic AI to accelerate backend development workflows.",
+    "summaryLead": "Software Engineer with 3 years of experience in Java backend development, production support, and incident management using Spring Boot and REST APIs.",
+    "summaryBody": "Improved API response time by 65% through backend optimization and reusable architecture design. Proven expertise in Severity 1 (P1) issue resolution, root cause analysis, debugging, and SQL query analysis. Actively working with Generative AI and Agentic AI, leveraging Model Context Protocol (MCP) for agentic workflows, LLM integration, RAG pipelines, and prompt engineering.",
+    "contact": {
+      "phone": "+91 8610805779",
+      "phoneHref": "tel:+918610805779",
+      "email": "gangatharan.r.be@gmail.com",
+      "emailHref": "mailto:gangatharan.r.be@gmail.com",
+      "linkedinDisplay": "linkedin.com/in/gangatharan01",
+      "linkedinUrl": "https://linkedin.com/in/gangatharan01"
+    }
+  },
+  "telemetry": {
+    "sessionLabel": "runtime-session: backend-core",
+    "statusBadge": "ACTIVE",
+    "metrics": [
+      {
+        "label": "EXPERIENCE",
+        "value": "3",
+        "unit": "Years",
+        "sublabel": "Java Backend Engineering"
+      },
+      {
+        "label": "PERFORMANCE",
+        "value": "65%",
+        "unit": "Faster",
+        "sublabel": "API Response Optimization"
+      }
+    ],
+    "logs": [
+      {
+        "prefix": ">",
+        "text": "sys.init(stack=\"java-spring-boot\")",
+        "tone": "primary"
+      },
+      {
+        "prefix": "•",
+        "text": "Microservices: Spring Boot + Oracle DB",
+        "tone": "secondary"
+      },
+      {
+        "prefix": "•",
+        "text": "P1 Resolution: RCA + Log Analysis",
+        "tone": "secondary"
+      },
+      {
+        "prefix": "•",
+        "text": "GenAI: MCP + LLM Integration",
+        "tone": "accent"
+      },
+      {
+        "prefix": "•",
+        "text": "Testing: JUnit + Mockito",
+        "tone": "muted"
+      }
+    ],
+    "version": "Java • Spring Boot • GenAI"
+  },
+  "pillars": [
+    {
+      "icon": "terminal",
+      "tone": "primary",
+      "title": "Java & Spring Boot",
+      "description": "Enterprise microservices, REST APIs, Spring Security, JPA/Hibernate, and Oracle DB — 3 years of production-grade backend engineering."
+    },
+    {
+      "icon": "troubleshoot",
+      "tone": "secondary",
+      "title": "Production Support & RCA",
+      "description": "Severity 1 (P1) issue resolution, root cause analysis, log analysis, SQL debugging, and SonarQube vulnerability remediation."
+    },
+    {
+      "icon": "hub",
+      "tone": "tertiary",
+      "title": "Generative AI & Agentic AI",
+      "description": "MCP-based agentic pipelines, LLM integration, RAG pipelines, prompt engineering, and AI-assisted backend development."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Backend Engineer",
+      "company": "Accenture",
+      "client": "AT&T",
+      "period": "03/2024 to Present",
+      "system": "Enterprise Lease Management & Payment System",
+      "summary": "Working on an enterprise Lease Management & Payment System for AT&T supporting real estate leasing, vendor coordination, tower installation tracking, and payment processing. Designed and developed scalable microservices within a distributed architecture, integrated with document management systems, and optimized backend performance across modules.",
+      "responsibilities": "Designed and developed RESTful microservices with Spring Boot and Oracle DB. Resolved P1 production issues with quick turnaround. Performed root cause analysis and debugging for critical backend failures. Analyzed application logs and exception traces. Built generic backend components for standardized CRUD operations. Developed User Management APIs with RBAC. Increased automated test coverage using JUnit and Mockito. Resolved SonarQube code quality issues.",
+      "highlights": [
+        {
+          "icon": "settings_suggest",
+          "tone": "primary",
+          "title": "RESTful Microservices",
+          "description": "Designed and developed RESTful microservices using Spring Boot and Oracle DB for the enterprise lease platform."
+        },
+        {
+          "icon": "troubleshoot",
+          "tone": "primary",
+          "title": "P1 Issue Resolution & RCA",
+          "description": "Resolved high-priority Severity 1 (P1) production issues with quick turnaround, performing root cause analysis and log-based debugging."
+        },
+        {
+          "icon": "security",
+          "tone": "secondary",
+          "title": "Secure User Management APIs",
+          "description": "Built User Management APIs with role-based access control, exception handling, and SonarQube security scan remediation."
+        },
+        {
+          "icon": "school",
+          "tone": "secondary",
+          "title": "Knowledge Transfer",
+          "description": "Provided KT sessions to freshers during onboarding and guided junior team members on application workflows."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "lease-management-payment",
+      "flagship": true,
+      "diagramType": "none",
+      "badge": "ENTERPRISE PRODUCTION",
+      "subtitle": "Spring Boot Microservices & Oracle DB",
+      "title": "Lease Management & Payment System",
+      "description": "Enterprise-grade backend platform supporting lease lifecycle management, payment processing, vendor coordination, and document tracking for AT&T. Built with Spring Boot microservices and Oracle DB, integrated with IBM FileNet P8. Implemented background archival scheduler, SQL query optimization, reusable backend utilities for standardized CRUD and data validation, and secure User Management APIs with role-based access control.",
+      "outcome": "Reduced production incidents through improved testing and code refactoring. Increased system reliability and scalability. Enabled seamless enterprise document integration with IBM FileNet P8.",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Oracle DB",
+        "IBM FileNet P8",
+        "REST APIs",
+        "JUnit",
+        "Mockito",
+        "Spring Security"
+      ]
+    },
+    {
+      "id": "genai-agentic-integration",
+      "flagship": true,
+      "diagramType": "none",
+      "badge": "INITIATIVE • GENAI & MCP",
+      "subtitle": "AI-Assisted Backend Development",
+      "title": "Generative AI & Agentic AI Integration for Backend Development",
+      "description": "Hands-on initiative integrating Generative AI and Agentic AI into the backend development workflow using Model Context Protocol (MCP). Built agentic pipelines connecting AI agents with backend services and data sources. Leveraged LLMs for AI-assisted code generation, intelligent debugging, and automated documentation. Designed prompt engineering strategies for query generation, data transformation, and API documentation.",
+      "outcome": "Faster development cycles, improved code quality, and a strong foundation for building AI-powered backend systems. Enabled multi-step autonomous backend tasks via Agentic AI workflows.",
+      "tags": [
+        "Generative AI",
+        "Agentic AI",
+        "MCP",
+        "LLM Integration",
+        "Prompt Engineering",
+        "RAG Pipelines",
+        "Python"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "backend-java",
+      "title": "Backend / Java",
+      "subtitle": "Core enterprise development stack",
+      "icon": "terminal",
+      "tone": "primary",
+      "footnote": "3 Years Production Core",
+      "items": [
+        "Java",
+        "Spring Boot",
+        "Spring MVC",
+        "Spring Security",
+        "REST APIs",
+        "Microservices",
+        "JPA / Hibernate"
+      ]
+    },
+    {
+      "id": "ai-genai",
+      "title": "AI / GenAI",
+      "subtitle": "Agentic workflows & LLM tooling",
+      "icon": "neurology",
+      "tone": "secondary",
+      "footnote": "Applied Generative & Agentic AI",
+      "items": [
+        "Generative AI",
+        "Agentic AI",
+        "MCP (Model Context Protocol)",
+        "LLM Integration",
+        "Prompt Engineering",
+        "RAG Pipelines",
+        "AI-Assisted Development"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data & DB",
+      "subtitle": "Relational databases & query tuning",
+      "icon": "database",
+      "tone": "primary",
+      "footnote": "SQL & Production DB Support",
+      "items": [
+        "SQL",
+        "Oracle DB",
+        "PostgreSQL",
+        "Toad",
+        "Performance Tuning"
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools & Quality",
+      "subtitle": "Testing, CI/CD, support & RCA",
+      "icon": "build",
+      "tone": "tertiary",
+      "footnote": "Quality & Incident Operations",
+      "items": [
+        "JUnit",
+        "Mockito",
+        "Maven",
+        "Git",
+        "Azure Pipelines",
+        "Postman",
+        "Jira",
+        "Root Cause Analysis",
+        "Log Analysis",
+        "Production Support"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "icon": "emoji_events",
+      "tone": "primary",
+      "title": "Accenture Celebrates Excellence — Client Champion",
+      "description": "FY'26 Q2 Team Category winner, recognizing ownership of the client relationship and going beyond boundaries to do what is best for the client."
+    },
+    {
+      "icon": "stars",
+      "tone": "secondary",
+      "title": "AT&T ACE Award — Q2 FY'26 Winner",
+      "description": "Recipient of the AT&T ACE Award in recognition of outstanding contribution to the team."
+    },
+    {
+      "icon": "bug_report",
+      "tone": "tertiary",
+      "title": "P1 Production Hero",
+      "description": "Recognized for resolving high-priority Severity 1 (P1) production API failures with quick turnaround, improving application reliability through root cause analysis, code refactoring, and increased automated test coverage."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. — Electrical and Electronics Engineering",
+      "institution": "KPR Institute of Engineering and Technology, Coimbatore, Tamil Nadu",
+      "period": "2019–2023"
+    }
+  ]
+}

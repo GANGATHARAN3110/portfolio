@@ -1,0 +1,22 @@
+{
+  "name": "gangatharan-portfolio",
+  "version": "1.0.0",
+  "description": "Live personal portfolio website for Gangatharan R (Software Engineer | Java | Generative AI | Agentic AI) served by Node.js with JSON file persistence.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "portfolio",
+    "generative-ai",
+    "agentic-ai",
+    "java-backend",
+    "nodejs"
+  ],
+  "author": "Gangatharan R",
+  "license": "MIT"
+}
